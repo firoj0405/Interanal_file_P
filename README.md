@@ -1,2 +1,2 @@
-# Interanal_file_P
+# Internal_file_P
 Camaigen automate
